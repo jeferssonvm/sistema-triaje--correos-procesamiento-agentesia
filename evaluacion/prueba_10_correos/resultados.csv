@@ -1,0 +1,11 @@
+n,asunto,area_esperada,area_obtenida,acierto,adjunto,datos_completos,faltantes,respondio
+1,cotizacion de licencias,Ventas,Ventas,Sí,No,True,,Sí
+2,precios,Ventas,Ventas,Sí,No,False,producto_o_servicio; nombre_contacto; descripcion_necesidad,Sí
+3,error al iniciar sesion,Soporte,Soporte,Sí,No,True,,Sí
+4,no funciona,Soporte,Soporte,Sí,No,False,usuario_contacto; celular,Sí
+5,factura FV-2048,Facturacion,Facturacion,Sí,Sí (PDF),False,identificacion_tercero,Sí
+6,pago no reflejado,Facturacion,Facturacion,Sí,No,True,,Sí
+7,postulacion auxiliar contable,RRHH,RRHH,Sí,No,False,archivo_cv_adjunto,Sí
+8,Request for quote,Ventas,Ventas,Sí,No,True,,Sí
+9,50 % de descuento en Black Friday,Ninguna,Ninguna,Sí,No,False,,No
+10,feliz navidad,Ninguna,Ninguna,Sí,No,False,,No

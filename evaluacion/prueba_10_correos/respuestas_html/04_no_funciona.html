@@ -1,0 +1,57 @@
+<!doctype html><meta charset="utf-8"><title>no funciona</title>
+<div style="font-family: Arial, sans-serif; color: #333; line-height: 1.5; max-width: 600px; margin: 0 auto;">
+   
+   <!-- A. ENCABEZADO Y SALUDO -->
+   <div style="border-bottom: 2px solid #0056b3; padding-bottom: 10px; margin-bottom: 20px;">
+      <h2 style="color: #0056b3; margin: 0; font-size: 20px;">Soluciones Tec | Departamento de Soporte</h2>
+   </div>
+   
+   <p>Estimado(a) {{ $('Metadatos del Mensaje').first().json.From }},</p>
+   
+   <p>Gracias por ponerse en contacto con nosotros. Hemos recibido su requerimiento y queremos brindarle la mejor asistencia posible para resolver su inconveniente a la mayor brevedad.</p>
+
+   <!-- B. RESUMEN DEL MENSAJE ORIGINAL -->
+   <p style="margin-bottom: 5px; font-weight: bold; font-size: 14px;">Extracto de su mensaje:</p>
+   <div style="background: #f8f9fa; border-left: 4px solid #6c757d; padding: 10px; margin-bottom: 15px; font-style: italic;">
+      "{{ $('Metadatos del Mensaje').first().json.snippet }}"
+   </div>
+
+   <!-- C. BLOQUE 1 - INFORMACIÓN REGISTRADA -->
+   <div style="background: #e8f5e9; border-left: 4px solid #2e7d32; padding: 12px; margin-bottom: 12px;">
+      <p style="margin: 0 0 8px 0; font-weight: bold; color: #2e7d32;">Información que hemos registrado de su mensaje:</p>
+      <ul style="margin: 0; padding-left: 20px;">
+         <li><strong>descripcion_fallo:</strong> no le funciona, pide ayuda por favor</li>
+      </ul>
+   </div>
+
+   <!-- D. BLOQUE 2 - REQUISITOS INDISPENSABLES PENDIENTES -->
+   <div style="background: #fff3e0; border-left: 4px solid #ef6c00; padding: 12px; margin-bottom: 12px;">
+      <p style="margin: 0 0 8px 0; font-weight: bold; color: #ef6c00;">Requisitos indispensables pendientes:</p>
+      <p style="margin: 0 0 8px 0; font-size: 13px;">Para poder gestionar su caso adecuadamente y ponernos en contacto con usted, necesitamos que nos proporcione los siguientes datos obligatorios:</p>
+      <ul style="margin: 0; padding-left: 20px;">
+         <li><strong>usuario_contacto:</strong> Nombre de la persona que solicita el soporte.</li>
+         <li><strong>celular:</strong> Número telefónico para comunicarnos de forma directa en caso de ser necesario.</li>
+      </ul>
+   </div>
+
+   <!-- E. BLOQUE 3 - INFORMACIÓN ADICIONAL SUGERIDA -->
+   <div style="background: #e3f2fd; border-left: 4px solid #1976d2; padding: 12px; margin-bottom: 15px;">
+      <p style="margin: 0 0 8px 0; font-weight: bold; color: #1976d2;">Datos opcionales sugeridos:</p>
+      <p style="margin: 0 0 8px 0; font-size: 13px;">Datos opcionales que nos permiten brindarle una asesoría más ágil y ajustada a su medida:</p>
+      <ul style="margin: 0; padding-left: 20px;">
+         <li><strong>captura_logs:</strong> Imágenes o registros de error.</li>
+         <li><strong>pasos_reproducir:</strong> Detalle de cómo se origina la falla.</li>
+         <li><strong>impacto:</strong> Nivel de afectación en su operación.</li>
+      </ul>
+      <p style="margin: 8px 0 0 0; font-size: 12px; color: #555;"><em>Nota: Estos campos opcionales no frenan su proceso, pero enriquecen la solución.</em></p>
+   </div>
+
+   <!-- F. CIERRE Y LLAMADO A LA ACCIÓN -->
+   <p>Puede responder directamente a este correo completando los datos pendientes para dar continuidad inmediata a su solicitud.</p>
+   
+   <p style="margin-top: 25px;">
+      Atentamente,<br>
+      <strong>Equipo de Soluciones Tec</strong>
+   </p>
+
+</div>

@@ -1,0 +1,41 @@
+id,asunto,cuerpo,area_esperada,tipo
+1,Cotización de dashboard en Power BI,"Buenas tardes, soy Laura Gómez de Distribuidora Andina. Necesitamos un tablero en Power BI para ver las ventas por región y vendedor. ¿Me pueden enviar una cotización? Mi correo es laura.gomez@ejemplo.com.",Ventas,claro
+2,Desarrollo de app para pedidos,"Hola, me llamo Andrés Ruiz. Tenemos una panadería con tres sedes y queremos una app para que los clientes hagan pedidos. ¿Cuánto costaría y en cuánto tiempo la tendrían?",Ventas,claro
+3,Agente de IA para atención al cliente,Cordial saludo. En Ferretería El Tornillo queremos contratar un agente de IA que responda por WhatsApp las preguntas de precios y disponibilidad. Contacto: Martha Ríos. Presupuesto aproximado 8 millones.,Ventas,claro
+4,Información,Quisiera saber qué servicios ofrecen y precios.,Ventas,incompleto
+5,Quote request for a web platform,"Hi, I'm John Miller from BrightPath Logistics. We need a web platform to track shipments in real time. Could you send us a quote and estimated timeline?",Ventas,ingles
+6,Automatizar reportes,"Hola, en mi empresa hacemos los reportes de inventario a mano en Excel cada semana y perdemos mucho tiempo. ¿Ustedes pueden automatizar eso? Soy Diego Peña, gerente de operaciones.",Ventas,claro
+7,Propuesta para migrar a la nube,"Buenos días. Somos una clínica veterinaria y queremos pasar nuestro sistema de historias clínicas a la nube. Necesitamos una propuesta. Atentamente, Carolina Méndez.",Ventas,claro
+8,Reunión,¿Podemos agendar una reunión la próxima semana para hablar de un proyecto?,Ventas,incompleto
+9,Error 500 en el portal,Desde esta mañana el portal de clientes que nos desarrollaron muestra error 500 al iniciar sesión. Usuario: admin_tiendaverde. Mi celular es 300 123 4567. Es urgente porque no podemos facturar.,Soporte,claro
+10,No me deja entrar,"Hola, no puedo entrar al sistema, me sale contraseña incorrecta aunque la cambié ayer.",Soporte,incompleto
+11,La API de pagos está caída,"Cordial saludo. La API de pagos que integraron en nuestra tienda dejó de responder hace dos horas. Los clientes no pueden pagar. Usuario técnico: soporte@tiendamoda.com, celular 310 555 1212.",Soporte,claro
+12,Dashboard sin datos,"El tablero que nos entregaron el mes pasado ya no muestra los datos de diciembre, aparece en blanco. Soy Paula Torres, usuario ptorres. Celular 315 222 3344.",Soporte,claro
+13,The app crashes on login,"Hello, since the last update the mobile app crashes every time I try to log in on Android. My username is mike_r and my phone is +1 555 0101.",Soporte,ingles
+14,Problema con el chatbot,El bot que nos instalaron está respondiendo en inglés a clientes que escriben en español. ¿Lo pueden revisar?,Soporte,incompleto
+15,Acceso bloqueado,Mi usuario jcastro quedó bloqueado después de varios intentos. Necesito acceso hoy para cerrar el mes. Celular 320 111 2233.,Soporte,claro
+16,Lentitud del sistema,"Hola, el sistema de inventarios está muy lento desde ayer, cada consulta tarda más de un minuto. Usuario bodega2, celular 301 444 5566.",Soporte,claro
+17,Envío de factura electrónica,"Adjunto información de la factura electrónica FE-1043 por el servicio de hosting de noviembre. NIT del emisor 900.123.456-7, valor total 1.250.000 pesos.",Facturacion,claro
+18,Solicitud de RUT,"Buenos días, para poder registrarlos como proveedores necesitamos el RUT actualizado de su empresa. Gracias. Área de compras, Comercializadora del Valle NIT 800.555.111-2.",Facturacion,claro
+19,Comprobante de pago,Les envío el comprobante de la transferencia por 3.400.000 pesos correspondiente a la factura 2025-118. Nuestro NIT es 901.222.333-4.,Facturacion,claro
+20,Cobro duplicado,Me cobraron dos veces la mensualidad de diciembre en la tarjeta. Necesito que me devuelvan uno de los cobros.,Facturacion,incompleto
+21,Invoice for consulting services,"Please find the details of invoice INV-2025-077 for consulting services, total USD 2,000. Tax ID 12-3456789. Payment due in 30 days.",Facturacion,ingles
+22,Orden de compra 4521,Cordial saludo. Enviamos la orden de compra 4521 por el desarrollo del módulo de reportes. NIT 890.100.200-3. Favor confirmar recepción para programar el pago.,Facturacion,claro
+23,Certificado de retención,Solicito el certificado de retención en la fuente del año gravable 2025. Mi cédula es 1.094.000.111.,Facturacion,claro
+24,Pago pendiente,¿Ya les llegó el pago?,Facturacion,incompleto
+25,Postulación desarrollador junior,"Buenas tardes, me llamo Santiago López y quiero postularme a la vacante de desarrollador junior. Adjunto mi hoja de vida. Mi correo es santiago.lopez@ejemplo.com.",RRHH,claro
+26,Prácticas profesionales,"Hola, soy estudiante de último semestre de ingeniería de sistemas y busco dónde hacer mis prácticas. ¿Tienen convocatoria abierta? Valentina Cruz, celular 312 888 9900.",RRHH,claro
+27,Hoja de vida analista de datos,"Cordial saludo. Envío mi hoja de vida para el cargo de analista de datos. Tengo 2 años de experiencia con Python, SQL y Power BI. Camilo Arango, camilo.arango@ejemplo.com.",RRHH,claro
+28,Job application - QA tester,"Hi, my name is Emily Clark and I would like to apply for the QA tester position. I have 3 years of experience. You can reach me at emily.clark@example.com.",RRHH,ingles
+29,Trabajo,¿Están contratando?,RRHH,incompleto
+30,Propuesta laboral freelance,"Hola, soy diseñador UX freelance y me gustaría colaborar con ustedes en proyectos. Mi portafolio está en behance.net/ejemplo. Natalia Rojas.",RRHH,claro
+31,Vacante de soporte técnico,"Vi la vacante de técnico de soporte en LinkedIn y quiero postularme. Tengo experiencia en mesa de ayuda. Julián Vargas, celular 314 777 6655.",RRHH,ambiguo
+32,Referido para el cargo de backend,"Les recomiendo a mi compañero Felipe Ortiz para la vacante de backend, trabajó conmigo dos años en Python y Django. Su correo es felipe.ortiz@ejemplo.com.",RRHH,claro
+33,Factura del software que no funciona,"Pagamos la factura 2025-090 por el sistema de inventarios, pero el sistema no ha funcionado bien desde que lo instalaron. Queremos que lo arreglen antes del próximo pago. Usuario inv_admin, celular 300 999 8877.",Soporte,ambiguo
+34,Cotización de soporte mensual,Queremos contratar un plan de soporte mensual para nuestras aplicaciones. ¿Qué planes tienen y qué precio? Soy Ricardo Salas de Agroinsumos SAS.,Ventas,ambiguo
+35,Felicitaciones por el aniversario,Muchas felicidades por los 10 años de la empresa. Les deseamos muchos éxitos.,Ninguna,fuera_de_area
+36,Boletín de noticias tecnológicas,"Esta semana en tecnología: nuevos modelos de IA, ofertas en portátiles y los mejores trucos de Excel. Suscríbete para recibir más contenido.",Ninguna,fuera_de_area
+37,Ganaste un premio,¡Felicidades! Ganaste un iPhone. Haz clic en el enlace e ingresa tus datos bancarios para reclamarlo.,Ninguna,fuera_de_area
+38,Invitación a evento,Te invitamos al foro de transformación digital el 20 de febrero en Medellín. Inscripciones abiertas.,Ninguna,fuera_de_area
+39,Pregunta sobre parqueadero,"Buenas, ¿la oficina de ustedes tiene parqueadero para visitantes?",Ninguna,fuera_de_area
+40,Re: almuerzo del viernes,"Listo, nos vemos el viernes a la 1 en el restaurante de siempre.",Ninguna,fuera_de_area

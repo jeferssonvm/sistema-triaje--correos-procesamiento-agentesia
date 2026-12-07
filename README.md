@@ -20,7 +20,7 @@ El caso elegido es la bandeja de entrada compartida de una empresa. Alguien tien
 
 - **Entrada:** correos que llegan a una cuenta de Gmail de pruebas, con o sin un PDF adjunto (facturas, hojas de vida, reportes de error).
 - **Reglas de negocio:** una hoja de Google Sheets con una fila por área y las columnas `Categoria`, `Campos_Obligatorios` y `Campos_Opcionales`. Así se cambian las reglas sin tocar el flujo.
-- **Casos de prueba:** 4 correos escritos a mano, uno por área.
+- **Casos de prueba:** 4 correos iniciales, uno por área, y 40 correos para la evaluación ([`evaluacion/correos_prueba.csv`](evaluacion/correos_prueba.csv)).
 
 ## Enfoque
 
@@ -79,11 +79,50 @@ Para que el flujo no dependa de texto libre, el agente de reglas de negocio resp
 
 ## Resultados
 
-- Probé el flujo con **4 correos, uno por área**. Cada uno llegó al área esperada y recibió su respuesta automática, incluidos los que traían PDF adjunto.
+- En la primera prueba, con **4 correos, uno por área**, cada uno llegó al área esperada y recibió su respuesta automática, incluidos los que traían PDF adjunto.
 - El esquema JSON evitó que el modelo respondiera con formatos inesperados: el enrutamiento siempre recibió una categoría válida.
 - Sacar las reglas a Google Sheets permite agregar o cambiar campos obligatorios sin editar el flujo.
 
-**Limitación:** 4 correos alcanzan para validar que el flujo funciona, no para medir qué tan bien clasifica. El siguiente paso es un conjunto de prueba más grande (ver *Próximos pasos*).
+## Evaluación con 40 correos
+
+### Cómo se probó
+
+Se probaron 40 correos escritos a mano, cada uno con su área correcta, con el fin de tener variedad: Ventas (9), Soporte (9), Facturación (8), RRHH (8) y 6 correos que no pertenecen a ninguna área (spam, saludos e invitaciones). Además, se incluyeron correos de distintos tipos: totalmente claros, incompletos, en inglés (por si la empresa es internacional), ambiguos entre dos áreas y fuera de área, para comprobar que el flujo los clasifica como "Ninguna".
+
+Los correos se pasaron por el agente de reglas de negocio con un flujo de evaluación aparte en n8n, que no envía respuestas, y los resultados se analizaron con pandas en [`evaluacion/analisis_evaluacion.ipynb`](evaluacion/analisis_evaluacion.ipynb).
+
+### Errores encontrados
+
+Al analizar los resultados se encontró un error en la configuración: el agente de reglas de negocio solo recibía la información del PDF adjunto y no el texto del correo. Por lo cual, cuando el correo llegaba sin PDF, el agente no tenía con qué clasificarlo y casi siempre lo enviaba a Soporte (36 de 40 correos).
+
+### Correcciones y resultados
+
+Antes de las correcciones, el flujo acertó solo 9 de los 40 correos (22.5 %). Se realizaron los siguientes cambios:
+
+- El agente recibe el asunto y el texto del correo, además de la información del PDF.
+- Se agregó la categoría "Ninguna" para los correos que no pertenecen a ningún área, los cuales no reciben respuesta.
+- Se ajustó el prompt para que los correos muy cortos de posibles clientes (por ejemplo, "¿Están contratando?") se clasifiquen en su área y no queden como "Ninguna".
+- Se corrigió el nodo que une el texto del correo con el PDF, ya que hacía que el agente se ejecutara dos veces.
+
+| Versión | Aciertos |
+|---|---|
+| Original | 9 de 40 (22.5 %) |
+| Con el texto del correo | 34 de 40 (85 %) |
+| Con la categoría "Ninguna" | 37 de 40 (92.5 %) |
+| Final | 39 de 40 (97.5 %) |
+
+
+Con las correcciones, el flujo mejoró considerablemente: ya detecta correctamente 39 de los 40 correos. El único error es el correo "¿Podemos agendar una reunión la próxima semana para hablar de un proyecto?", que quedó como "Ninguna".
+
+### Prueba de punta a punta con 10 correos
+
+Después de las correcciones se activó el flujo y se enviaron 10 correos desde otra cuenta de Gmail a la cuenta de triaje, con el fin de probar el camino completo: lectura del correo, lectura del PDF, clasificación y respuesta. Los 10 quedaron en el área correcta, el PDF de la factura se leyó bien y los correos de publicidad y saludo no se respondieron.
+
+En esta prueba aparecieron fallas que no se veían en la evaluación anterior, ya que esa no enviaba respuestas: el nodo de respuesta perdía el ID del correo después del agente y el saludo de algunas respuestas salía como texto de código. Ambas se corrigieron. Los correos, las respuestas y las observaciones están en [`evaluacion/prueba_10_correos/`](evaluacion/prueba_10_correos/).
+
+### Limitaciones
+
+Falta probar con una mayor cantidad de correos, ya que una cosa son los correos de prueba escritos a mano y otra la manera en que escribe una gran cantidad de personas. Además, los correos los escribió la misma persona que ajustó el prompt, por lo cual el resultado puede ser optimista. Por consiguiente, el siguiente paso es implementarlo con correos reales, guardar la información de lo que se respondió y compararla para saber qué hay que mejorar.
 
 ## Tecnologías
 
@@ -116,7 +155,8 @@ Para que el flujo no dependa de texto libre, el agente de reglas de negocio resp
 ```text
 ├── CorreoIA.json                # Flujo de n8n para importar
 ├── proyecto_triaje_ia_n8n.md    # Documentación técnica detallada
-├── docs/img/flujo-n8n.png       # Captura del flujo
+├── evaluacion/                  # 40 correos de prueba, resultados, notebook y prueba con 10 correos
+├── docs/img/                    # Captura del flujo
 └── README.md
 ```
 
@@ -124,7 +164,10 @@ Las respuestas de prueba originales no se publican porque contienen correos y te
 
 ## Próximos pasos
 
-- [ ] Armar un conjunto de 30 a 50 correos variados (ambiguos, sin datos, en otro idioma) y medir el % de aciertos por área
+- [x] Armar un conjunto de 40 correos variados (ambiguos, sin datos, en otro idioma) y medir el % de aciertos por área
+- [x] Probar el flujo completo con 10 correos enviados a la cuenta de triaje
+- [ ] Probar con correos reales de clientes y comparar lo que se respondió
+- [ ] Responder en el idioma del correo y no pedir datos que ya vienen en el PDF
 - [ ] Guardar cada correo procesado en una hoja de registro para tener métricas (volumen por área, % con datos incompletos, tiempo de respuesta)
-- [ ] Manejar correos que no pertenecen a ninguna área
+- [x] Manejar correos que no pertenecen a ninguna área
 - [ ] Probar el mismo flujo con la API de Claude y comparar resultados

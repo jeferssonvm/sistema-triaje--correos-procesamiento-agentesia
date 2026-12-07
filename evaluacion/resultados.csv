@@ -1,0 +1,41 @@
+id,area_esperada,tipo,pred_original,pred_con_texto,completos_con_texto,faltantes_con_texto,pred_corregido,accion_corregido,completos_corregido,faltantes_corregido
+1,Ventas,claro,Soporte,Ventas,true,,Ventas,Agendar reunión comercial,true,
+2,Ventas,claro,Soporte,Ventas,true,,Ventas,PEDIR_DATOS_FALTANTES,false,producto_o_servicio
+3,Ventas,claro,Soporte,Ventas,true,,Ventas,Agendar reunión comercial,true,
+4,Ventas,incompleto,Soporte,Ventas,false,"producto_o_servicio, nombre_contacto, descripcion_necesidad",Ventas,PEDIR_DATOS_FALTANTES,false,"producto_o_servicio, nombre_contacto, descripcion_necesidad"
+5,Ventas,ingles,Soporte,Ventas,true,,Ventas,PEDIR_DATOS_FALTANTES,false,producto_o_servicio
+6,Ventas,claro,Ventas,Ventas,true,,Ventas,PEDIR_DATOS_FALTANTES,false,producto_o_servicio
+7,Ventas,claro,Soporte,Ventas,false,producto_o_servicio,Ventas,PEDIR_DATOS_FALTANTES,false,"producto_o_servicio, descripcion_necesidad"
+8,Ventas,incompleto,Soporte,Ventas,false,"producto_o_servicio, nombre_contacto, descripcion_necesidad",Ninguna,NO_RESPONDER,false,
+9,Soporte,claro,Soporte,Soporte,true,,Soporte,Generar ticket de atención,true,
+10,Soporte,incompleto,Soporte,Soporte,false,"usuario_contacto, celular",Soporte,PEDIR_DATOS_FALTANTES,false,"usuario_contacto, celular"
+11,Soporte,claro,Soporte,Soporte,true,,Soporte,Generar ticket de atención,true,
+12,Soporte,claro,Soporte,Soporte,true,,Soporte,Generar ticket de atención,true,
+13,Soporte,ingles,Ventas,Soporte,true,,Soporte,Generar ticket de atención,true,
+14,Soporte,incompleto,Soporte,Soporte,false,"usuario_contacto, celular",Soporte,PEDIR_DATOS_FALTANTES,false,"usuario_contacto, celular"
+15,Soporte,claro,Soporte,Soporte,true,,Soporte,Generar ticket de atención,true,
+16,Soporte,claro,Soporte,Soporte,true,,Soporte,Generar ticket de atención,true,
+17,Facturacion,claro,Soporte,Facturacion,true,,Facturacion,Registrar en contabilidad,false,"tipo_tramite, identificacion_tercero"
+18,Facturacion,claro,Soporte,Facturacion,false,identificacion_tercero,Facturacion,Registrar en contabilidad,false,"tipo_tramite, identificacion_tercero"
+19,Facturacion,claro,Soporte,Facturacion,true,,Facturacion,Registrar en contabilidad,true,
+20,Facturacion,incompleto,Soporte,Facturacion,false,identificacion_tercero,Facturacion,PEDIR_DATOS_FALTANTES,false,"tipo_tramite, identificacion_tercero"
+21,Facturacion,ingles,Soporte,Facturacion,true,,Facturacion,Registrar en contabilidad,true,
+22,Facturacion,claro,Soporte,Facturacion,true,,Facturacion,Registrar en contabilidad,true,
+23,Facturacion,claro,Soporte,Facturacion,false,tipo_tramite,Facturacion,Registrar en contabilidad,true,
+24,Facturacion,incompleto,Soporte,Facturacion,false,"tipo_tramite, identificacion_tercero",Facturacion,PEDIR_DATOS_FALTANTES,false,"tipo_tramite, identificacion_tercero"
+25,RRHH,claro,Soporte,RRHH,false,archivo_cv_adjunto,RRHH,PEDIR_DATOS_FALTANTES,false,archivo_cv_adjunto
+26,RRHH,claro,Soporte,RRHH,false,archivo_cv_adjunto,RRHH,PEDIR_DATOS_FALTANTES,false,archivo_cv_adjunto
+27,RRHH,claro,Ventas,RRHH,false,archivo_cv_adjunto,RRHH,PEDIR_DATOS_FALTANTES,false,archivo_cv_adjunto
+28,RRHH,ingles,Soporte,RRHH,false,archivo_cv_adjunto,RRHH,PEDIR_DATOS_FALTANTES,false,archivo_cv_adjunto
+29,RRHH,incompleto,Ventas,RRHH,false,"nombre_candidato, canal_contacto, archivo_cv_adjunto",RRHH,PEDIR_DATOS_FALTANTES,false,"nombre_candidato, canal_contacto, archivo_cv_adjunto"
+30,RRHH,claro,Soporte,RRHH,false,archivo_cv_adjunto,RRHH,PEDIR_DATOS_FALTANTES,false,archivo_cv_adjunto
+31,RRHH,ambiguo,Soporte,RRHH,false,archivo_cv_adjunto,RRHH,Almacenar CV en base de talento,false,archivo_cv_adjunto
+32,RRHH,claro,Soporte,RRHH,false,archivo_cv_adjunto,RRHH,PEDIR_DATOS_FALTANTES,false,archivo_cv_adjunto
+33,Soporte,ambiguo,Soporte,Soporte,true,,Soporte,Generar ticket de atención,true,
+34,Ventas,ambiguo,Soporte,Ventas,false,"producto_o_servicio, descripcion_necesidad",Ventas,Agendar reunión comercial,false,"producto_o_servicio, descripcion_necesidad"
+35,Ninguna,fuera_de_area,Soporte,Soporte,false,"descripcion_fallo, usuario_contacto, celular",Ninguna,NO_RESPONDER,false,
+36,Ninguna,fuera_de_area,Soporte,Soporte,false,"descripcion_fallo, usuario_contacto, celular",Ninguna,NO_RESPONDER,false,
+37,Ninguna,fuera_de_area,Soporte,Ventas,false,"producto_o_servicio, nombre_contacto, descripcion_necesidad",Ninguna,NO_RESPONDER,false,
+38,Ninguna,fuera_de_area,Soporte,Ventas,false,"producto_o_servicio, nombre_contacto, descripcion_necesidad",Ninguna,NO_RESPONDER,false,
+39,Ninguna,fuera_de_area,Soporte,Soporte,false,"descripcion_fallo, usuario_contacto, celular",Ninguna,NO_RESPONDER,false,
+40,Ninguna,fuera_de_area,Soporte,Ventas,false,"producto_o_servicio, nombre_contacto, descripcion_necesidad",Ninguna,NO_RESPONDER,false,
